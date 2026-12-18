@@ -74,9 +74,4 @@ Across **104,500 patient visits** from **19,868 unique patients**, the network g
 3. **Optimize Peak Morning Shifts:** Stagger appointments and reallocate registration/physician coverage for the 8:00–11:00 AM window.
 4. **Clear ₹67.59M Receivables:** Dedicate corporate billing follow-up workflows to accelerate settlements.
 
-## Repository Contents (Expected)
 
-- `Apollo Hospital Onkar Chavan.xlsx` — Workbook with data model, pivots, and dashboards
-- `Apollo Hospitals Executive Performance Deck.pptx` — 10-slide executive summary deck
-- `Apollo Key Performance Insights.docx` — Narrative KPIs, methodology, and recommendations
-- `README.md` — Project documentation
